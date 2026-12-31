@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    background-color: #070711;
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(99, 102, 241, 0.16), transparent 38%),
+      radial-gradient(circle at 85% 5%, rgba(168, 85, 247, 0.12), transparent 36%);
+    color: #f1f5f9;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+  }
+
+  /* Subtle dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(139, 92, 246, 0.25);
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(139, 92, 246, 0.45);
+  }
+}
+
+@layer components {
+  .glass-panel {
+    background: rgba(13, 13, 29, 0.72);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(139, 92, 246, 0.14);
+  }
+
+  .glass-card {
+    background: rgba(20, 20, 43, 0.65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(139, 92, 246, 0.12);
+    transition: border-color 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+  }
+
+  .glass-card:hover {
+    border-color: rgba(139, 92, 246, 0.34);
+    background: rgba(25, 25, 54, 0.78);
+  }
+
+  .sonic-text-gradient {
+    background: linear-gradient(135deg, #a5b4fc 0%, #c084fc 55%, #e879f9 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
